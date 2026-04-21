@@ -272,11 +272,15 @@
       </div>
 
       <div>
-        <div class="sec-title">ALSO — 振り返り系</div>
+        <div class="sec-title">ALSO — 開催後に見返す</div>
         <div class="also">
+          <div class="row" style="background:var(--accent-soft);border-radius:6px;padding:10px 10px 10px 12px;margin:-4px -10px 4px -12px;border-top:0;">
+            <div class="l"><span class="cmd">/round report [id]</span> <span style="font-size:10px;color:oklch(0.32 0.14 255);font-weight:700;letter-spacing:0.15em;margin-left:4px;">NEW</span></div>
+            <div class="r"><b>1開催のまとめレポート</b>（概要 + 出題一覧）。<span class="cmd">id</span> 省略で最新ラウンド。</div>
+          </div>
           <div class="row">
             <div class="l"><span class="cmd">/song search</span></div>
-            <div class="r">過去の出題履歴を検索（部分一致・表記ゆれ吸収、最大10件）。</div>
+            <div class="r">過去の出題を検索。曲名・アーティストに加え <b>作品名でもヒット</b>。表記ゆれ吸収、最大10件。</div>
           </div>
           <div class="row">
             <div class="l"><span class="cmd">/stats [user]</span></div>
@@ -291,6 +295,10 @@
 
       <div class="callout">
         <b>quick-log で「未解決」が出たら：</b> ユーザー指定が曖昧だった合図。安全側の仕様で、<b>完全一致＋候補1人</b>のときだけ正解が付きます。曖昧な行はスキップ扱い → その問題の ✋ ボタンから手動で正解者を指定してください。確実なのは <span class="cmd">&lt;@ユーザーID&gt;</span> 形式。
+      </div>
+
+      <div class="callout" style="background:#fff;border:1px dashed var(--line);color:var(--ink-2);">
+        <b style="color:var(--ink);">⭐ ハイライト転記（任意機能）：</b> リアクションが一定数以上付いたメッセージを専用チャンネルへ転記。<b>サーバーごとに有効化されている場合のみ</b>。進行の必須機能ではありません。
       </div>
     </div>
   </div>

@@ -342,7 +342,7 @@
     <rect x="200" y="720" width="80" height="6" fill="#3b66d9"/>
     <text x="200" y="800" font-family="sans-serif" font-size="32" font-weight="500" fill="#6b6860">FOR 出題者・運営補助  ·  v1.0 / 2026.04</text>
     <g transform="translate(1600 960)" font-family="monospace" font-size="22" fill="#6b6860">
-      <text text-anchor="end" x="0" y="0">01 / 12</text>
+      <text text-anchor="end" x="0" y="0">01 / 13</text>
     </g>
   </svg>
 </template>
@@ -364,12 +364,12 @@
     <div class="meta">
       <div>FOR <b>出題者・運営補助</b></div>
       <div>READ <b>約5分</b></div>
-      <div>PAGES <b>01 / 12</b></div>
+      <div>PAGES <b>01 / 13</b></div>
     </div>
   </div>
   <div class="ftr">
     <span>← / → でページ送り</span>
-    <span class="num">01 / 12</span>
+    <span class="num">01 / 13</span>
   </div>
 </section>
 
@@ -394,7 +394,7 @@
           <li>ラウンド用スレッドの作成と進行パネル設置</li>
           <li>出題ごとの曲情報・正解者の記録</li>
           <li>過去履歴の検索と参加統計の表示</li>
-          <li>盛り上がった瞬間のハイライト転記（任意）</li>
+          <li>盛り上がった瞬間のハイライト転記（任意、サーバーごとに有効）</li>
         </ul>
       </div>
       <div class="card soft">
@@ -415,7 +415,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>ABOUT</span><span class="num">02 / 12</span></div>
+  <div class="ftr"><span>ABOUT</span><span class="num">02 / 13</span></div>
 </section>
 
 <!-- ============= 03 全体の流れ ============= -->
@@ -470,7 +470,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>FLOW</span><span class="num">03 / 12</span></div>
+  <div class="ftr"><span>FLOW</span><span class="num">03 / 13</span></div>
 </section>
 
 <!-- ============= 04 /round start ============= -->
@@ -554,7 +554,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>START A ROUND</span><span class="num">04 / 12</span></div>
+  <div class="ftr"><span>START A ROUND</span><span class="num">04 / 13</span></div>
 </section>
 
 <!-- ============= 05 次の曲をセット ============= -->
@@ -627,7 +627,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>ASK A QUESTION</span><span class="num">05 / 12</span></div>
+  <div class="ftr"><span>ASK A QUESTION</span><span class="num">05 / 13</span></div>
 </section>
 
 <!-- ============= 06 ✋ / ❌ ============= -->
@@ -713,7 +713,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>RECORD RESULT</span><span class="num">06 / 12</span></div>
+  <div class="ftr"><span>RECORD RESULT</span><span class="num">06 / 13</span></div>
 </section>
 
 <!-- ============= 07 /round end ============= -->
@@ -756,7 +756,7 @@
           <div class="mark">i</div>
           <div>
             <h4>終わったあとでも振り返りは自由</h4>
-            <p><span class="cmd">/song search</span> や <span class="cmd">/stats</span> はいつでも実行できます。</p>
+            <p><span class="cmd">/round report</span>（この回のまとめ）・<span class="cmd">/song search</span>（曲を掛け返す）・<span class="cmd">/stats</span>（履歴統計） は後からいつでも実行できます。</p>
           </div>
         </div>
       </div>
@@ -789,7 +789,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>END A ROUND</span><span class="num">07 / 12</span></div>
+  <div class="ftr"><span>END A ROUND</span><span class="num">07 / 13</span></div>
 </section>
 
 <!-- ============= 08 A / B モード ============= -->
@@ -829,7 +829,7 @@
     </div>
 
   </div>
-  <div class="ftr"><span>TWO MODES</span><span class="num">08 / 12</span></div>
+  <div class="ftr"><span>TWO MODES</span><span class="num">08 / 13</span></div>
 </section>
 
 <!-- ============= 09 Aモードの使い方 ============= -->
@@ -882,7 +882,7 @@
       </div>
     </div>
   </div>
-  <div class="ftr"><span>MODE A</span><span class="num">09 / 12</span></div>
+  <div class="ftr"><span>MODE A</span><span class="num">09 / 13</span></div>
 </section>
 
 <!-- ============= 10 Bモードの使い方 (quick-log) ============= -->
@@ -946,71 +946,189 @@ Flamingo / 米津玄師
       </div>
     </div>
   </div>
-  <div class="ftr"><span>MODE B</span><span class="num">10 / 12</span></div>
+  <div class="ftr"><span>MODE B</span><span class="num">10 / 13</span></div>
 </section>
 
-<!-- ============= 11 振り返り & よくあるつまずき ============= -->
-<section data-label="振り返りとつまずき">
+<!-- ============= 11 開催後の振り返り ============= -->
+<section data-label="開催後の振り返り">
   <div class="hdr">
     <div class="brand"><span class="dot"></span>INTROLOG</div>
-    <div class="chap">10 · LOOK BACK & TROUBLE</div>
+    <div class="chap">10 · AFTER THE ROUND</div>
   </div>
   <div class="body">
-    <div class="eyebrow">開催後に便利 / つまずいたら</div>
-    <h2 class="page">振り返りは2つのコマンド。困ったら4つのチェック。</h2>
+    <div class="eyebrow"><span class="chip" style="background:#111;color:#fff;border-color:transparent;margin-right:10px;">開催後</span> 3つのコマンドで「この回どうだった？」を見返す</div>
+    <h2 class="page">1開催ぶんのまとめ／曲を掘り返す／参加者の記録。</h2>
 
-    <div class="grid-2" style="margin-top:18px;">
-      <div>
-        <div style="font-family:var(--mono);font-size:13px;letter-spacing:0.15em;color:var(--ink-3);margin-bottom:12px;">LOOK BACK</div>
-        <div class="card" style="margin-bottom:14px;">
-          <h3><span class="cmd">/song search query:&lt;文字&gt;</span></h3>
-          <p>過去の出題履歴を検索。曲名・アーティストの部分一致、<b>半角カナ／全角／ひらがな</b>のゆれを吸収。出題回数と最終出題日時を最大10件表示。<br><span style="font-size:13px;color:var(--ink-3);">※ 作品名での検索には未対応（今後対応予定）</span></p>
-        </div>
-        <div class="card">
-          <h3><span class="cmd">/stats [user]</span></h3>
-          <p>引数なしでギルド全体（総ラウンド・総出題・総正解・Top 5）。user指定でその人の正解数・参加ラウンド数・最終記録。</p>
+    <div class="grid-3" style="margin-top:18px;">
+      <!-- /round report — spotlight -->
+      <div class="card" style="grid-column: span 3; padding:0; overflow:hidden; border:2px solid var(--ink);">
+        <div style="display:grid;grid-template-columns: 7fr 5fr;min-height:0;">
+          <div style="padding:24px 28px;display:flex;flex-direction:column;gap:12px;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span class="chip" style="background:var(--ink);color:var(--bg);border-color:transparent;font-family:var(--mono);letter-spacing:0.12em;">1開催のレポート</span>
+              <span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);">NEW</span>
+            </div>
+            <h3 style="font-size:30px;margin:0;font-weight:900;letter-spacing:-0.01em;"><span class="cmd" style="font-size:0.72em;">/round report [id]</span></h3>
+            <p style="font-size:17px;line-height:1.6;color:var(--ink-2);margin:0;">
+              <b>「この回どうだったか」を1枚にまとめて見る</b>ためのコマンド。<br>
+              <span class="cmd">id</span> を省略すると、<b>このサーバーの最新ラウンド</b>が表示されます。開催直後にぽんと打つ想定。
+            </p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:15px;line-height:1.5;color:var(--ink-2);margin-top:4px;">
+              <div>▸ ラウンド名 / mode / status</div>
+              <div>▸ 開始〜終了時刻</div>
+              <div>▸ 問題数（正解／不正解／スキップ）</div>
+              <div>▸ 正解記録数 / Top 正解者</div>
+              <div style="grid-column:span 2;">▸ 出題一覧（曲・アーティスト・作品名があれば表示）</div>
+            </div>
+            <div style="background:var(--bg-2);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--ink-3);margin-top:4px;">
+              ランキング機能や自動表彰ではありません。<b>読み取り専用の1枚レポート</b>です。
+            </div>
+          </div>
+
+          <div style="padding:18px 20px 18px 0;">
+            <div class="discord" style="height:100%;">
+              <div class="head"><span class="hash">#</span> 4月定例 <span style="font-size:12px;color:var(--ink-3);margin-left:auto;font-family:var(--mono);">スレッド</span></div>
+              <div class="body-m">
+                <div class="msg">
+                  <div class="av"></div>
+                  <div>
+                    <div class="name">あなた</div>
+                    <div class="content"><span class="cmd">/round report</span></div>
+                  </div>
+                </div>
+                <div class="msg">
+                  <div class="av bot"></div>
+                  <div>
+                    <div class="name">introlog <span class="tag">APP</span></div>
+                    <div class="embed">
+                      <div class="et">📖 #42 · 4月定例 レポート</div>
+                      <div class="ef"><span class="k">mode：</span>A（ガッツリ）　<span class="k">status：</span>終了</div>
+                      <div class="ef"><span class="k">開催：</span>21:00 → 22:18</div>
+                      <div class="ef"><span class="k">問題：</span>18問（正解12 / 不正解5 / スキップ1）</div>
+                      <div class="ef"><span class="k">Top：</span>@あなた 6 / @friend 4 / @nanashi 2</div>
+                    </div>
+                    <div class="embed" style="margin-top:6px;">
+                      <div class="et">出題一覧</div>
+                      <div class="ef" style="font-size:12px;line-height:1.6;">Q1 Lemon — 米津玄師 《アンナチュラル》（1人正解）<br>Q2 Flamingo — 米津玄師（不正解）<br>Q3 紅蓮華 — LiSA 《鬼滅の刃》（2人正解）<br><span style="color:var(--ink-3);">… 他 15 問</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
+      <!-- /song search -->
+      <div class="card">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+          <h3 style="margin:0;"><span class="cmd">/song search query:&lt;文字&gt;</span></h3>
+          <span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);font-size:11px;padding:2px 8px;">作品名対応 NEW</span>
+        </div>
+        <p style="font-size:15px;line-height:1.6;color:var(--ink-2);margin:0;">
+          過去の出題履歴から曲を掘り返す。<b>曲名・アーティスト・作品名</b>で検索可能。半角カナ・ひらがな等の表記ゆれも自動吸収。最大10件。
+        </p>
+        <div style="background:var(--bg-2);border-radius:8px;padding:10px 12px;margin-top:10px;font-family:var(--mono);font-size:13px;line-height:1.7;color:var(--ink-2);">
+          <span class="cmd" style="font-size:12px;">Lemon</span> → 曲名ヒット<br>
+          <span class="cmd" style="font-size:12px;">米津</span> → アーティスト一致<br>
+          <span class="cmd" style="font-size:12px;">アンナチュラル</span> → 作品: … に一致
+        </div>
+        <p style="font-size:12px;color:var(--ink-3);margin:8px 0 0;line-height:1.5;">※ 検索対象は「その曲が出題されたときに入力された作品名」です。</p>
+      </div>
+
+      <!-- /stats -->
+      <div class="card">
+        <h3 style="margin:0 0 8px;"><span class="cmd">/stats [user]</span></h3>
+        <p style="font-size:15px;line-height:1.6;color:var(--ink-2);margin:0;">
+          参加者の記録を見る。引数なしで<b>ギルド全体</b>（総ラウンド・総出題・総正解・Top 5）。<br>
+          <span class="cmd">user:</span> を付けると<b>その人</b>の正解数・参加ラウンド数・最終記録。
+        </p>
+        <div style="background:var(--bg-2);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:13px;line-height:1.6;color:var(--ink-3);">
+          <b style="color:var(--ink-2);">使い分けの目安：</b><br>
+          1開催をじっくり見る → <span class="cmd" style="font-size:12px;">/round report</span><br>
+          曲から掘り返す → <span class="cmd" style="font-size:12px;">/song search</span><br>
+          全体の活動量を見る → <span class="cmd" style="font-size:12px;">/stats</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ftr"><span>AFTER THE ROUND</span><span class="num">11 / 13</span></div>
+</section>
+
+<!-- ============= 12 ハイライト & つまずき ============= -->
+<section data-label="ハイライトとつまずき">
+  <div class="hdr">
+    <div class="brand"><span class="dot"></span>INTROLOG</div>
+    <div class="chap">11 · EXTRAS & TROUBLE</div>
+  </div>
+  <div class="body">
+    <div class="eyebrow">あると便利な任意機能 / 困ったとき</div>
+    <h2 class="page">⭐ ハイライト転記は「ある場合だけ」。困ったら4つチェック。</h2>
+
+    <div class="grid-5-5" style="margin-top:18px;">
+      <!-- Highlights -->
       <div>
-        <div style="font-family:var(--mono);font-size:13px;letter-spacing:0.15em;color:var(--ink-3);margin-bottom:12px;">TROUBLE</div>
+        <div style="font-family:var(--mono);font-size:13px;letter-spacing:0.15em;color:var(--ink-3);margin-bottom:10px;">EXTRA · HIGHLIGHTS</div>
+        <div class="card" style="border:1px dashed var(--line); background:var(--bg-2);">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+            <h3 style="margin:0;font-size:22px;">⭐ ハイライト転記</h3>
+            <span class="chip" style="background:#fff;border:1px solid var(--line);color:var(--ink-2);font-size:11px;padding:2px 10px;">任意機能 · opt-in</span>
+          </div>
+          <p style="font-size:16px;line-height:1.65;color:var(--ink-2);margin:0 0 12px;">
+            スレッド内のメッセージに <b>⭐ が一定数以上付くと</b>、専用チャンネルへそのメッセージを<b>1回だけ転記</b>する機能。盛り上がった瞬間・名言のログ用。
+          </p>
+          <ul style="margin:0 0 12px;padding-left:20px;font-size:15px;line-height:1.7;color:var(--ink-2);">
+            <li>進行の必須機能ではありません</li>
+            <li>絵文字（既定 <b>⭐</b>）と閾値（既定 <b>3</b>）・転記先チャンネルは<b>サーバーごとの設定</b></li>
+            <li>有効化されていないサーバーでは、そもそも動きません</li>
+          </ul>
+          <div class="ph" style="height:54px;font-size:12px;">※ スクリーンショット差し替え可：ハイライト転記 Embed の実例</div>
+          <div style="background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:12px;font-size:13px;color:var(--ink-2);line-height:1.55;">
+            <b>運営補助メモ：</b> 有効化には <span class="cmd" style="font-size:11px;">HIGHLIGHT_CHANNEL_ID</span>（および任意で絵文字・閾値）の環境変数設定が必要です。Botホスト担当に相談してください。
+          </div>
+        </div>
+      </div>
+
+      <!-- Trouble -->
+      <div>
+        <div style="font-family:var(--mono);font-size:13px;letter-spacing:0.15em;color:var(--ink-3);margin-bottom:10px;">TROUBLE</div>
         <div class="rows">
-          <div class="row" style="grid-template-columns: 280px 1fr;padding:14px 0;">
-            <div class="lhs" style="font-size:18px;">ボタンが反応しない</div>
-            <div class="rhs" style="font-size:16px;">ラウンドはまだ進行中？ <span class="cmd">/round end</span> 済みならパネルはグレーアウトしています。</div>
+          <div class="row" style="grid-template-columns: 260px 1fr;padding:12px 0;">
+            <div class="lhs" style="font-size:17px;">ボタンが反応しない</div>
+            <div class="rhs" style="font-size:15px;">ラウンドはまだ進行中？ <span class="cmd">/round end</span> 済みならパネルはグレーアウトしています。</div>
           </div>
-          <div class="row" style="grid-template-columns: 280px 1fr;padding:14px 0;">
-            <div class="lhs" style="font-size:18px;">コマンドが出てこない</div>
-            <div class="rhs" style="font-size:16px;">Botの権限不足の可能性。サーバー管理者に「メッセージの送信 / 公開スレッドの作成 / 埋め込みリンク」の有無を確認。</div>
+          <div class="row" style="grid-template-columns: 260px 1fr;padding:12px 0;">
+            <div class="lhs" style="font-size:17px;">コマンドが出てこない</div>
+            <div class="rhs" style="font-size:15px;">Botの権限不足の可能性。サーバー管理者に「メッセージの送信 / 公開スレッドの作成 / 埋め込みリンク」の有無を確認。</div>
           </div>
-          <div class="row" style="grid-template-columns: 280px 1fr;padding:14px 0;">
-            <div class="lhs" style="font-size:18px;">quick-log で「未解決」が出た</div>
-            <div class="rhs" style="font-size:16px;">ユーザー指定が曖昧だった合図。その曲の問題にある ✋ ボタンから<b>手動で正解者を指定</b>してください。</div>
+          <div class="row" style="grid-template-columns: 260px 1fr;padding:12px 0;">
+            <div class="lhs" style="font-size:17px;">quick-log で「未解決」が出た</div>
+            <div class="rhs" style="font-size:15px;">ユーザー指定が曖昧だった合図。その曲の問題にある ✋ ボタンから<b>手動で正解者を指定</b>してください。</div>
           </div>
-          <div class="row" style="grid-template-columns: 280px 1fr;padding:14px 0;">
-            <div class="lhs" style="font-size:18px;">⭐ハイライト転記が来ない</div>
-            <div class="rhs" style="font-size:16px;">この機能は<b>任意（opt-in）</b>。サーバー側で有効化されていない／絵文字・閾値が違う、のいずれか。</div>
+          <div class="row" style="grid-template-columns: 260px 1fr;padding:12px 0;">
+            <div class="lhs" style="font-size:17px;">⭐ ハイライトが転記されない</div>
+            <div class="rhs" style="font-size:15px;">任意機能（opt-in）のため、<b>サーバー側で有効化されていない</b>か、絵文字・閾値が違う／権限不足の可能性。「壊れている」ではありません。</div>
           </div>
         </div>
 
-        <div class="callout ok" style="margin-top:16px;">
+        <div class="callout ok" style="margin-top:14px;">
           <div class="mark">i</div>
           <div>
             <h4>原則：Botが止まっても開催は続けられます</h4>
-            <p>記録はあとから quick-log で追加可能。焦って再起動を繰り返す必要はありません。</p>
+            <p>記録はあとから <span class="cmd">/quiz quick-log</span> で追加可能。焦って再起動を繰り返す必要はありません。</p>
           </div>
         </div>
       </div>
     </div>
   </div>
-  <div class="ftr"><span>LOOK BACK & TROUBLE</span><span class="num">11 / 12</span></div>
+  <div class="ftr"><span>EXTRAS & TROUBLE</span><span class="num">12 / 13</span></div>
 </section>
 
 <!-- ============= 12 最初はここだけ ============= -->
 <section data-label="まずはここだけ">
   <div class="hdr">
     <div class="brand"><span class="dot"></span>INTROLOG</div>
-    <div class="chap">11 · START HERE</div>
+    <div class="chap">12 · START HERE</div>
   </div>
   <div class="body">
     <div class="eyebrow">5分で読む要約</div>
@@ -1048,8 +1166,8 @@ Flamingo / 米津玄師
       <div class="final-row">
         <div class="n">5</div>
         <div>
-          <div class="t">最後に <span class="cmd">/round end</span></div>
-          <div class="s">終了のお知らせが出て操作パネルが無効化される。<span class="cmd">/song search</span> と <span class="cmd">/stats</span> はいつでも使える。</div>
+          <div class="t">最後に <span class="cmd">/round end</span> → 振り返りは <span class="cmd">/round report</span></div>
+          <div class="s">終了のお知らせが出て操作パネルが無効化。引き続き <span class="cmd">/round report</span>（この回のまとめ）・<span class="cmd">/song search</span>（作品名でもOK）・<span class="cmd">/stats</span> はいつでも。</div>
         </div>
       </div>
     </div>
@@ -1058,7 +1176,7 @@ Flamingo / 米津玄師
       別紙の「1枚チートシート」を開催中はそばに置いておくと便利です。
     </p>
   </div>
-  <div class="ftr"><span>START HERE</span><span class="num">12 / 12</span></div>
+  <div class="ftr"><span>START HERE</span><span class="num">13 / 13</span></div>
 </section>
 
 </deck-stage>
