@@ -596,7 +596,7 @@
             <div class="n">3</div>
             <div>
               <p class="what">送信 → <b>条件に当てはまると</b>、自分にだけ「分割候補の確認」が出る <span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);margin-left:4px;font-size:11px;padding:2px 8px;">NEW · 補助</span></p>
-              <p class="how">曲名欄に「曲名／アーティスト／作品名」を<b>まとめて入れたっぽいとき</b>だけ、Botが分割候補を提示します。<b>採用するか、元入力のまま登録するかは自分で選びます</b>（自動書き換えはしません）。出ないときはそのまま次へ。</p>
+              <p class="how">曲名欄に「曲名／アーティスト／作品名」を<b>まとめて入れたっぽいとき</b>だけ、Botが分割候補を提示します。選択肢は3つ：<b>✅ 採用（提案のまま登録）</b>／<b>📝 元入力のまま登録</b>／<b>✏️ 修正して再入力</b>（入力画面がもう一度開いて直せます）。自動書き換えはしません。出ないときはそのまま次へ。</p>
             </div>
           </li>
           <li>
@@ -617,7 +617,7 @@
             <div style="background:var(--bg-2);border-radius:8px;padding:8px 10px;text-align:center;">入力を送信</div>
             <div style="color:var(--ink-3);">→</div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <div style="background:var(--accent-soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;border:1px dashed color-mix(in oklch, var(--accent) 30%, transparent);">条件に当てはまる<br>→ <b>分割候補の確認UI</b> → どちらかを選んで登録</div>
+              <div style="background:var(--accent-soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;border:1px dashed color-mix(in oklch, var(--accent) 30%, transparent);">条件に当てはまる<br>→ <b>分割候補の確認UI</b> → 3択（採用 / 元入力のまま / 修正して再入力）</div>
               <div style="background:var(--bg-2);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;">条件に当てはまらない<br>→ そのまま登録</div>
             </div>
           </div>
@@ -638,22 +638,23 @@
                   <div class="ef"><span class="k">アーティスト：</span>米津玄師</div>
                   <div class="ef"><span class="k">作品名：</span>アンナチュラル</div>
                   <div class="ef" style="margin-top:6px;font-size:12px;color:var(--ink-3);">※ 必ず正しいとは限りません。最終判断は出題者です。</div>
-                  <div class="panel-row">
+                  <div class="panel-row" style="flex-wrap:wrap;gap:6px;">
                     <button class="btn ok" style="font-size:13px;">✅ 提案内容で登録</button>
                     <button class="btn" style="font-size:13px;">📝 元入力のまま登録</button>
+                    <button class="btn" style="font-size:13px;">✏️ 修正して再入力</button>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="ph" style="height:50px;margin-top:10px;font-size:12px;">※ スクリーンショット差し替え可：入力補正提案の確認UI（✅／📝 の2ボタン）</div>
+        <div class="ph" style="height:50px;margin-top:10px;font-size:12px;">※ スクリーンショット差し替え可：入力補正提案の確認UI（✅／📝／✏️ の3ボタン）</div>
 
         <div class="callout" style="margin-top:14px;">
           <div class="mark">!</div>
           <div>
             <h4>補完ではなく「候補提示」。勝手には変えません</h4>
-            <p style="font-size:14px;line-height:1.55;">AIが正しく分けてくれるとは限らないので、<b>必ず確認画面が出て、出題者が選ぶ</b>作りです。API未設定・エラー・提案不成立のときは従来どおり、入れた文字がそのまま記録されます。</p>
+            <p style="font-size:14px;line-height:1.55;">AIが正しく分けてくれるとは限らないので、<b>必ず確認画面が出て、出題者が選ぶ</b>作りです。提案が微妙なときは <b>✏️ 修正して再入力</b> を押せば、入力画面がもう一度開いて直せます。API未設定・エラー・提案不成立のときは従来どおり、入れた文字がそのまま記録されます。</p>
           </div>
         </div>
       </div>
@@ -897,7 +898,7 @@
     <div class="rows" style="margin-top:20px;">
       <div class="row">
         <div class="lhs"><span class="cmd">/quiz setlist add</span></div>
-        <div class="rhs">曲をリスト末尾に1曲追加。<b>title</b>必須 / <b>artist</b>任意 / <b>work</b>任意（タイアップ作品名）。同じコマンドを繰り返して登録していく。<br><span style="font-size:13px;color:var(--ink-3);">※ titleに情報が混ざっていそうなときは、<b>分割候補の確認が出ることがあります</b>（採用するか元入力のままかを選べます）。</span></div>
+        <div class="rhs">曲をリスト末尾に1曲追加。<b>title</b>必須 / <b>artist</b>任意 / <b>work</b>任意（タイアップ作品名）。同じコマンドを繰り返して登録していく。<br><span style="font-size:13px;color:var(--ink-3);">※ titleに情報が混ざっていそうなときは、<b>分割候補の確認が出ることがあります</b>（採用／元入力のまま／修正して再入力 の3択）。</span></div>
       </div>
       <div class="row">
         <div class="lhs"><span class="cmd">/quiz setlist list</span></div>
@@ -922,7 +923,7 @@
         <div class="mark" style="background:var(--accent);">？</div>
         <div>
           <h4>分割候補の確認（補助機能）</h4>
-          <p><span class="cmd">title</span> に 「<b>Lemon / 米津玄師 / アンナチュラル</b>」「<b>紅蓮華（鬼滅の刃）</b>」のようにまとめて入れてしまったとき、分けた候補が<b>確認UI</b>で提示されます。<b>採用（<span class="cmd">✅</span>）も、元入力のまま登録（<span class="cmd">📝</span>）も選べます</b>。artist と work が全部埋まっているときや、短く自然な曲名だけのときは出ません。</p>
+          <p><span class="cmd">title</span> に 「<b>Lemon / 米津玄師 / アンナチュラル</b>」「<b>紅蓮華（鬼滅の刃）</b>」のようにまとめて入れてしまったとき、分けた候補が<b>確認UI</b>で提示されます。<b>採用（<span class="cmd">✅</span>）／元入力のまま登録（<span class="cmd">📝</span>）／修正して再入力（<span class="cmd">✏️</span>）の3択から選べます</b>。artist と work が全部埋まっているときや、短く自然な曲名だけのときは出ません。</p>
         </div>
       </div>
       <div class="callout">
