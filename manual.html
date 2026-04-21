@@ -450,19 +450,27 @@
       </div>
       <div class="node">
         <span class="arrow"></span>
-        <div class="k">くり返し</div>
-        <div class="l">次の曲へ</div>
-        <div class="d">パネルの🎵をまた押す</div>
+        <div class="k">次へ</div>
+        <div class="l"><span style="font-size:20px;">進行操作パネル（最新）</span><br><span style="font-size:16px;font-weight:500;color:var(--ink-3);">が自動で最下部に出る</span></div>
+        <div class="d">上に戻らずにそのまま🎵を押せる</div>
       </div>
       <div class="node end">
         <div class="k">終了</div>
         <div class="l">/round end</div>
-        <div class="d">終了のお知らせが出て操作パネルが無効化される</div>
+        <div class="d">終了のお知らせが出て最新パネルが無効化される</div>
       </div>
-      <div class="loop" style="grid-column:2 / span 3;">くり返しゾーン：曲が尽きるまで、🎵 → ✋ or ❌ をループ</div>
+      <div class="loop" style="grid-column:2 / span 3;">くり返しゾーン：スレッド最下部だけ見て、🎵 → ✋ or ❌ を繰り返す</div>
     </div>
 
     <div class="callout" style="margin-top:24px;">
+      <div class="mark">!</div>
+      <div>
+        <h4>毎問、スレッドの一番下だけ見ていればOK</h4>
+        <p>結果が出ると、<b>次の「進行操作パネル（最新）」がスレッド最下部に自動で出ます</b>。上にスクロールして戻る必要はありません。古いパネルは削除されるか、残っていても押せない状態になります。</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:16px;">
       <div class="mark">!</div>
       <div>
         <h4>押し忘れても大丈夫</h4>
@@ -567,27 +575,34 @@
     <div class="eyebrow">この画面でやること</div>
     <h2 class="page">🎵 を押して、曲名＋アーティスト＋作品名を入れる。</h2>
 
-    <div class="grid-5-5" style="margin-top:16px;">
+    <div class="grid-5-5" style="margin-top:12px;">
       <div>
         <ol class="steps">
           <li>
             <div class="n active">1</div>
             <div>
-              <p class="what">操作パネルの <span class="kbd"><span class="emoji">🎵</span>次の曲を出題</span> を押す</p>
+              <p class="what">スレッド最下部の <b>進行操作パネル（最新）</b> の <span class="kbd"><span class="emoji">🎵</span>次の曲を出題</span> を押す</p>
               <p class="how">曲名を入れる小さな入力画面（ポップアップ）が開きます。</p>
             </div>
           </li>
           <li>
             <div class="n">2</div>
             <div>
-              <p class="what">3つの欄を埋める。<b>曲名は必須</b>、アーティスト・作品名は任意 <span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);margin-left:4px;">NEW</span></p>
+              <p class="what">3つの欄を埋める。<b>曲名は必須</b>、アーティスト・作品名は任意</p>
               <p class="how">欄は上から <b>曲名</b> ／ <b>アーティスト</b> ／ <b>タイアップ作品名（アニメ・ドラマ・ゲーム等）</b> の3つ。書き方は自由。「Lemon」でも「れもん」でも、半角カナ「ﾚﾓﾝ」でも、あとから同じ曲として検索でまとまります。</p>
             </div>
           </li>
           <li>
             <div class="n">3</div>
             <div>
-              <p class="what">送信すると「出題中」のお知らせがスレッドに出る</p>
+              <p class="what">送信 → <b>条件に当てはまると</b>、自分にだけ「分割候補の確認」が出る <span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);margin-left:4px;font-size:11px;padding:2px 8px;">NEW · 補助</span></p>
+              <p class="how">曲名欄に「曲名／アーティスト／作品名」を<b>まとめて入れたっぽいとき</b>だけ、Botが分割候補を提示します。<b>採用するか、元入力のまま登録するかは自分で選びます</b>（自動書き換えはしません）。出ないときはそのまま次へ。</p>
+            </div>
+          </li>
+          <li>
+            <div class="n">4</div>
+            <div>
+              <p class="what">登録されて「出題中」のお知らせがスレッドに出る</p>
               <p class="how">曲名・アーティスト・<b>作品名もすべて伏せられます</b>（ヒントや答えが漏れないように）。下に ✋ と ❌ の2ボタンが出ているので、結果が出たら押します。</p>
             </div>
           </li>
@@ -595,33 +610,50 @@
       </div>
 
       <div>
-        <div class="discord">
+        <!-- Mini branch diagram -->
+        <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;">
+          <div style="font-family:var(--mono);font-size:11px;letter-spacing:0.15em;color:var(--ink-3);margin-bottom:10px;">FLOW · 送信後の分岐</div>
+          <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;font-size:13px;">
+            <div style="background:var(--bg-2);border-radius:8px;padding:8px 10px;text-align:center;">入力を送信</div>
+            <div style="color:var(--ink-3);">→</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <div style="background:var(--accent-soft);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;border:1px dashed color-mix(in oklch, var(--accent) 30%, transparent);">条件に当てはまる<br>→ <b>分割候補の確認UI</b> → どちらかを選んで登録</div>
+              <div style="background:var(--bg-2);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;">条件に当てはまらない<br>→ そのまま登録</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pseudo confirm UI -->
+        <div class="discord" style="margin-top:12px;">
           <div class="head"><span class="hash">#</span> 4月定例 <span style="font-size:12px;color:var(--ink-3);margin-left:auto;font-family:var(--mono);">スレッド</span></div>
           <div class="body-m">
             <div class="msg">
               <div class="av bot"></div>
               <div>
-                <div class="name">introlog <span class="tag">APP</span></div>
+                <div class="name">introlog <span class="tag">APP</span> <span style="font-size:11px;color:var(--ink-3);margin-left:6px;">自分にだけ見えています</span></div>
                 <div class="embed">
-                  <div class="et">🎧 4月定例 / Q1 出題中</div>
-                  <div class="ef"><span class="k">開始：</span>2026/04/20 21:02</div>
-                  <div class="ef" style="margin-top:4px;color:var(--ink-3);">※ 曲名・アーティスト・作品名はすべて、正解／不正解が出るまで伏せられます</div>
+                  <div class="et">💡 入力を分けた候補があります（任意）</div>
+                  <div class="ef" style="font-size:12px;color:var(--ink-3);">元の入力：<span style="color:var(--ink);">Lemon / 米津玄師 / アンナチュラル</span></div>
+                  <div class="ef" style="margin-top:6px;"><span class="k">曲名：</span>Lemon</div>
+                  <div class="ef"><span class="k">アーティスト：</span>米津玄師</div>
+                  <div class="ef"><span class="k">作品名：</span>アンナチュラル</div>
+                  <div class="ef" style="margin-top:6px;font-size:12px;color:var(--ink-3);">※ 必ず正しいとは限りません。最終判断は出題者です。</div>
                   <div class="panel-row">
-                    <button class="btn ok">✋ 正解者を指定</button>
-                    <button class="btn bad">❌ 不正解で次へ</button>
+                    <button class="btn ok" style="font-size:13px;">✅ 提案内容で登録</button>
+                    <button class="btn" style="font-size:13px;">📝 元入力のまま登録</button>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="ph" style="height:60px;margin-top:12px;">※ スクリーンショット差し替え可：3項目（曲名／アーティスト／作品名）になった「次の曲を出題」入力ポップアップ本体</div>
+        <div class="ph" style="height:50px;margin-top:10px;font-size:12px;">※ スクリーンショット差し替え可：入力補正提案の確認UI（✅／📝 の2ボタン）</div>
 
-        <div class="callout" style="margin-top:18px;">
+        <div class="callout" style="margin-top:14px;">
           <div class="mark">!</div>
           <div>
-            <h4>推測で書きません</h4>
-            <p>入れた文字がそのまま記録されます。曲名・アーティスト名は出題者の入力を正とする方針。</p>
+            <h4>補完ではなく「候補提示」。勝手には変えません</h4>
+            <p style="font-size:14px;line-height:1.55;">AIが正しく分けてくれるとは限らないので、<b>必ず確認画面が出て、出題者が選ぶ</b>作りです。API未設定・エラー・提案不成立のときは従来どおり、入れた文字がそのまま記録されます。</p>
           </div>
         </div>
       </div>
@@ -659,6 +691,13 @@
                 <p class="how">曲名・アーティスト・作品名・正解者が公開されます。名前は貼られますが通知は飛びません。</p>
               </div>
             </li>
+            <li>
+              <div class="n">3</div>
+              <div>
+                <p class="what" style="font-size:19px;"><b>次の「進行操作パネル（最新）」が、正解のすぐ下に自動で出る</b></p>
+                <p class="how">上に戻らなくてもそのまま🎵を押せます。古いパネルは削除済みか押せない状態。</p>
+              </div>
+            </li>
           </ol>
         </div>
       </div>
@@ -677,8 +716,8 @@
             <li>
               <div class="n">2</div>
               <div>
-                <p class="what" style="font-size:19px;">次の出題に進む</p>
-                <p class="how">操作パネルの <span class="kbd"><span class="emoji">🎵</span>次の曲を出題</span> をまた押して繰り返し。</p>
+                <p class="what" style="font-size:19px;"><b>次の「進行操作パネル（最新）」が、不正解のすぐ下に自動で出る</b></p>
+                <p class="how">そのまま <span class="kbd"><span class="emoji">🎵</span>次の曲を出題</span> を押して次の問へ。</p>
               </div>
             </li>
           </ol>
@@ -688,7 +727,7 @@
 
     <div class="discord" style="margin-top:24px;">
       <div class="head"><span class="hash">#</span> 4月定例 <span style="font-size:12px;color:var(--ink-3);margin-left:auto;font-family:var(--mono);">スレッド</span></div>
-      <div class="body-m" style="grid-template-columns:1fr 1fr;display:grid;gap:16px;">
+      <div class="body-m">
         <div class="msg">
           <div class="av bot"></div>
           <div>
@@ -700,16 +739,28 @@
             </div>
           </div>
         </div>
-        <div class="msg">
+        <div class="msg" style="margin-top:12px;">
           <div class="av bot"></div>
           <div>
             <div class="name">introlog <span class="tag">APP</span></div>
-            <div class="embed wrong">
-              <div class="et">❌ 4月定例 / Q2 不正解で次へ</div>
-              <div class="ef"><span class="k">曲：</span>Flamingo — 米津玄師</div>
+            <div class="embed" style="border-left-color:var(--accent);background:#fff;">
+              <div class="et">🧭 進行操作パネル（最新）</div>
+              <div class="ef" style="font-size:13px;color:var(--ink-3);">← 正解のすぐ下に自動配置</div>
+              <div class="panel-row">
+                <button class="btn">🎵 次の曲を出題</button>
+                <button class="btn">📜 用意したリストから出題</button>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+
+    <div class="callout ok" style="margin-top:16px;">
+      <div class="mark">i</div>
+      <div>
+        <h4>上にある古いパネルはどうなる？</h4>
+        <p>可能なら自動で削除されます。消せないときは <b>disabled（グレーアウト）</b> で残りますが、押しても何も起きないので安心してください。「最新パネルは常に一番下」と覚えておけばOK。</p>
       </div>
     </div>
   </div>
@@ -746,8 +797,8 @@
           <li>
             <div class="n">3</div>
             <div>
-              <p class="what">操作パネルのボタンがグレーアウトする</p>
-              <p class="how">🎵 も 📜 も押せなくなります。あとから見返しても混乱しません。</p>
+              <p class="what"><b>最新の進行操作パネルがグレーアウトする</b></p>
+              <p class="how">🎵 も 📜 も押せなくなります。うっかり次の問へ進めてしまう事故が防げます。</p>
             </div>
           </li>
         </ol>
@@ -775,7 +826,8 @@
                   <div class="ef"><span class="k">終了：</span>2026/04/20 22:18</div>
                 </div>
                 <div class="embed" style="margin-top:8px;">
-                  <div class="et">進行操作パネル</div>
+                  <div class="et">🧭 進行操作パネル（最新）</div>
+                  <div class="ef" style="font-size:13px;color:var(--ink-3);">← 終了と同時に無効化</div>
                   <div class="panel-row">
                     <button class="btn dis">🎵 次の曲を出題</button>
                     <button class="btn dis">📜 用意したリストから出題</button>
@@ -845,7 +897,7 @@
     <div class="rows" style="margin-top:20px;">
       <div class="row">
         <div class="lhs"><span class="cmd">/quiz setlist add</span></div>
-        <div class="rhs">曲をリスト末尾に1曲追加。<b>title</b>必須 / <b>artist</b>任意 / <b>work</b>任意（タイアップ作品名）<span class="chip" style="background:var(--accent-soft);border-color:transparent;color:oklch(0.32 0.14 255);margin-left:6px;">NEW</span>。同じコマンドを繰り返して登録していく。</div>
+        <div class="rhs">曲をリスト末尾に1曲追加。<b>title</b>必須 / <b>artist</b>任意 / <b>work</b>任意（タイアップ作品名）。同じコマンドを繰り返して登録していく。<br><span style="font-size:13px;color:var(--ink-3);">※ titleに情報が混ざっていそうなときは、<b>分割候補の確認が出ることがあります</b>（採用するか元入力のままかを選べます）。</span></div>
       </div>
       <div class="row">
         <div class="lhs"><span class="cmd">/quiz setlist list</span></div>
@@ -866,18 +918,18 @@
     </div>
 
     <div class="grid-2" style="margin-top:20px;">
-      <div class="callout">
-        <div class="mark">!</div>
+      <div class="callout" style="background:var(--accent-soft);border-color:color-mix(in oklch, var(--accent) 20%, transparent);">
+        <div class="mark" style="background:var(--accent);">？</div>
         <div>
-          <h4>セットリストはラウンドごと</h4>
-          <p><span class="cmd">/round end</span> で終了すると、次のラウンドでは空の状態から始まります（引き継ぎません）。</p>
+          <h4>分割候補の確認（補助機能）</h4>
+          <p><span class="cmd">title</span> に 「<b>Lemon / 米津玄師 / アンナチュラル</b>」「<b>紅蓮華（鬼滅の刃）</b>」のようにまとめて入れてしまったとき、分けた候補が<b>確認UI</b>で提示されます。<b>採用（<span class="cmd">✅</span>）も、元入力のまま登録（<span class="cmd">📝</span>）も選べます</b>。artist と work が全部埋まっているときや、短く自然な曲名だけのときは出ません。</p>
         </div>
       </div>
       <div class="callout">
         <div class="mark">!</div>
         <div>
-          <h4>clearは取り消せません</h4>
-          <p>消したリストは戻せません。心配なときは <span class="cmd">/quiz setlist list</span> で確認してから。</p>
+          <h4>セットリストはラウンドごと・clearは取り消せません</h4>
+          <p><span class="cmd">/round end</span> で終了すると次のラウンドでは空の状態から始まります（引き継ぎません）。<span class="cmd">/quiz setlist clear</span> は戻せないので、心配なときは <span class="cmd">/quiz setlist list</span> で確認してから。</p>
         </div>
       </div>
     </div>

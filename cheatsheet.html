@@ -209,7 +209,7 @@
           <div>
             <span class="tag">出題</span>
             <p class="what"><span class="kbd"><span class="e">🎵</span>次の曲をセット</span> を押す → <b>3項目</b>を入力</p>
-            <p class="how"><b>曲名</b>（必須）/ <b>アーティスト</b>（任意）/ <b>作品名</b>（任意・アニメ/ドラマ/ゲーム等のタイアップ）。「出題中」Embedが出て、<b>3項目すべて伏せられる</b>。半角カナ・ひらがな等のゆれは自動吸収。</p>
+            <p class="how"><b>曲名</b>（必須）/ <b>アーティスト</b>（任意）/ <b>作品名</b>（任意・タイアップ）。「出題中」Embedが出て <b>3項目すべて伏せられる</b>。表記ゆれは自動吸収。<br><span style="color:var(--ink-3);">⚡ 曲名欄に「曲名／アーティスト／作品名」をまとめて入れたっぽいときは <b>分割候補の確認UI</b>が出ることがあります。<span class="cmd">✅採用</span>／<span class="cmd">📝元入力のまま</span>を出題者が選択。自動書き換えなし。</span></p>
           </div>
         </div>
         <div class="step">
@@ -217,15 +217,15 @@
           <div>
             <span class="tag">正解 / 不正解</span>
             <p class="what"><span class="kbd" style="background:oklch(0.62 0.13 155);color:#fff;border-color:transparent;">✋ 正解者を指定</span> か <span class="kbd" style="background:oklch(0.55 0.14 25);color:#fff;border-color:transparent;">❌ 不正解で次へ</span></p>
-            <p class="how">✋ → 自分にだけ選択画面が出る。<b>複数人OK（最大10人）</b>。曲名・アーティスト・作品名と正解者が公開される形にEmbedが差し替わる。</p>
+            <p class="how">✋ → 自分にだけ選択画面が出る。<b>複数人OK（最大10人）</b>。曲名・アーティスト・作品名と正解者が公開される形にEmbedが差し替わる。<br><span style="color:var(--accent);font-weight:500;">↓ 正解 / 不正解のどちらでも、次の <b>進行操作パネル（最新）</b> が結果のすぐ下に自動配置されます。</span></p>
           </div>
         </div>
         <div class="step">
           <div class="n">4</div>
           <div>
             <span class="tag">くり返し</span>
-            <p class="what">次の曲は、またパネルの 🎵 から</p>
-            <p class="how">曲の数だけ 2 → 3 をループ。押し忘れても <span class="cmd">/quiz quick-log</span> であとから入力できる。</p>
+            <p class="what">次の曲は、<b>スレッド最下部</b>の最新パネルの 🎵 から</p>
+            <p class="how">上に戻らなくてOK。曲の数だけ 2 → 3 をループ。押し忘れても <span class="cmd">/quiz quick-log</span> であとから入力できる。</p>
           </div>
         </div>
         <div class="step">
@@ -233,7 +233,7 @@
           <div>
             <span class="tag">終了</span>
             <p class="what"><span class="cmd">/round end</span></p>
-            <p class="how">終了Embedが出てパネルがグレーアウト。ここで一区切り。<span class="cmd">/song search</span> / <span class="cmd">/stats</span> はいつでも。</p>
+            <p class="how">終了Embedが出て<b>最新パネルがグレーアウト</b>。ここで一区切り。<span class="cmd">/song search</span> / <span class="cmd">/stats</span> はいつでも。</p>
           </div>
         </div>
       </div>
@@ -252,6 +252,7 @@
               <b>開催前</b>
               <span class="cmd">/quiz setlist add title: artist: work:</span><br>
               <span class="cmd">/quiz setlist list</span>
+              <div style="font-size:10.5px;color:var(--ink-3);margin-top:4px;line-height:1.5;">titleに情報が混ざっていそうなときは分割候補の確認UIが出ることがあり（採用／元入力のままを選択）</div>
             </div>
             <div class="k" style="margin-top:4px;">
               <b>当日</b>
